@@ -39,7 +39,7 @@ test('sauvegarder tout, puis restaurer sur un téléphone vierge', async ({ page
   );
   await expect(page.getByRole('status').filter({ hasText: 'téléchargements' })).toBeVisible();
   await expect(reminder).toBeHidden();
-  await expect(page.getByText(/Dernière sauvegarde : \d+ \w+ \d{4}/)).toBeVisible();
+  await expect(page.getByText(/Dernière sauvegarde : \d+ \S+ \d{4}/)).toBeVisible();
 
   // Autre téléphone, vierge.
   const other = await browser.newContext({ ...test.info().project.use });
