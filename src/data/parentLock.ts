@@ -18,6 +18,7 @@ export const UNLOCK_MS = 5 * 60_000;
  */
 const PROTECTED = new Set<Route['name']>([
   'parent',
+  'parent-section',
   'players',
   'teams',
   'add-game',
